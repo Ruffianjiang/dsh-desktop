@@ -5,7 +5,7 @@
   "description": "DeepSeek Harness desktop shell — wraps `dsh web` as a native desktop app",
   "main": "electron/main.cjs",
   "private": true,
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder",
